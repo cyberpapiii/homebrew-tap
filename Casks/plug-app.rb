@@ -1,6 +1,6 @@
 cask "plug-app" do
-  version "0.12.2"
-  sha256 "90d9c87bd57e7d2716cb0febc2faad31637cc117609350d6ebf7a72852d07ff7"
+  version "0.13.0"
+  sha256 "efa431c430748b2378b8f3f5b2b37a8f9032ab03fffb3acac001562bca4a5d70"
 
   url "https://github.com/cyberpapiii/plug/releases/download/v#{version}/Plug-#{version}.dmg"
   name "Plug"
