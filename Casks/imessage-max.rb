@@ -1,6 +1,6 @@
 cask "imessage-max" do
-  version "2.5.0"
-  sha256 "4689eaa88f56252b8f2b75a8edf0b732ba0134bf1ee5144c5bbcdb0257fccef2"
+  version "2.6.0"
+  sha256 "e0c923e3ab94620178961bfefbf3021fb97642b6a49f6c48814d14109dce60a6"
 
   url "https://github.com/cyberpapiii/imessage-max/releases/download/v#{version}/iMessage-Max-#{version}.dmg"
   name "iMessage Max"
